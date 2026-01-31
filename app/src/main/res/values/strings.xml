@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Geofence App</string>
+    <string name="notification_enter_title">Entered geofence</string>
+    <string name="notification_enter_text">You entered geofence #%d</string>
+    <string name="notification_exit_title">Left geofence</string>
+    <string name="notification_exit_text">Left geofence #%d. Duration: %d sec</string>
+</resources>
